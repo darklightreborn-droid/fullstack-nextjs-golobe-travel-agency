@@ -120,7 +120,7 @@ export default async function RootLayout({ children }) {
             </SessionProvider>
           </StoreProvider>
         )}
-        <NextTopLoader showSpinner={false} color="hsl(159, 44%, 69%)" />
+        <NextTopLoader showSpinner={false} color="hsl(217, 91%, 60%)" />
         <Toaster richColors closeButton expand position="top-right" />
         <SetNecessaryCookies />
         <Analytics />
